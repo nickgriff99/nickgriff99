@@ -1,37 +1,30 @@
-# Hello world, I'm Nick 🧙‍♂️
+# Hey, I'm Nick Griffiths 🧙‍♂️
 
-Full-stack developer based in Provo, UT. I build web apps with React and TypeScript on the front, and I've been going deeper on the backend, most recently an event-sourced wallet system, because storing a balance is easy and *deriving* one from an immutable event log is way more interesting.
+Full-stack developer in Provo, UT. I ship TypeScript web apps end to end — React/Next.js on the client, Node and Postgres on the server — including payments, auth, and the awkward production details that tutorials skip.
 
-My motto is "go fast and break things"... but I write tests now, so mostly things stay unbroken.
+Currently building at [Spot Parking](https://github.com/spotparking).
 
-## 🔨 What I'm working on
+## Shipped 📦
 
-- **[TheListingHub:](https://github.com/nickgriff99/preishare-project)** an investment classifieds platform for passive commercial real estate. Next.js 16 (App Router), TypeScript, Tailwind v4, Framer Motion, and Supabase (Auth, Postgres, RLS).
-- **[Event-Sourced Wallet:](https://github.com/nickgriff99/wallet-dashboard)** a digital wallet backend where every transaction is an append-only event. Full audit trail, time-travel balance queries, and optimistic concurrency control.
-- **[Discord Music Bot:](https://github.com/nickgriff99/discord-bot)** TypeScript bot that streams YouTube audio into voice channels, with slash commands, multi-guild support, and a React + Vite web UI served by the bot itself.
+- **[ClackForge](https://github.com/nickgriff99/clackforge)** — Full-stack keyboard store with a 3D configurator, server-verified pricing, and concurrency-safe Stripe checkout. [Live demo](https://clackforge-client.onrender.com)
+- **[Receipts](https://github.com/nickgriff99/receipts-bot)** — Real-time Discord voice AI companion: streaming STT → LLM → TTS with barge-in, rate limiting, and Postgres memory
+- **[TheListingHub rebuild](https://github.com/nickgriff99/preishare-project)** — CRE investment classifieds platform on Next.js, Supabase (Auth + RLS), and Stripe Checkout. [Live demo](https://thelistinghub-demo.netlify.app)
+- **[Streak Garden](https://github.com/nickgriff99/streak-garden)** — Habit tracker where plant growth is derived from check-in history — Express, plain SQL/Postgres, React
 
-## 🧰 Tools I reach for
+## Stack 🖥️
 
-**Languages:** TypeScript, JavaScript, HTML, CSS, SQL
+**Languages:** TypeScript, JavaScript, SQL
 
-**Frontend:** React, Next.js, Tailwind CSS, Framer Motion, Vite, Bootstrap
+**Frontend:** React, Next.js, Vite, Tailwind CSS, Framer Motion
 
-**Backend & data:** Node.js, Supabase, PostgreSQL
+**Backend & data:** Node.js, Express, PostgreSQL, Prisma, Supabase
 
-**Workflow:** Git/GitHub, Vercel, Figma-to-code, REST APIs
+**Also:** Stripe, Vitest, Playwright, Docker, GitHub Actions, Netlify, Render
 
-## 🎯 Currently
-
-- 📈 Leveling up on testing (Vitest, Playwright) and backend architecture patterns
-- 🎵 Probably listening to whatever my own Discord bot is queuing up
-- ⚔️ Sharpening fundamentals on [Codewars](https://www.codewars.com)
-
-## 📫 Find me
+## Find me 🎯
 
 - 🌐 [nickhgriffiths.com](https://nickhgriffiths.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/nicholas-griffiths-1a1883220/)
-- ✍️ [Medium:](https://medium.com/@nichg999) where I write about what I'm learning
+- ✍️ [Medium](https://medium.com/@nichg999)
 
----
-
-*Open to frontend and full-stack opportunities! if you want to talk shop about React, event sourcing, or why your Discord server needs a better music bot, reach out.*
+Open to full-stack roles. If something in the repos is useful — or broken — reach out.
