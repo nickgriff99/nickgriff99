@@ -2,8 +2,6 @@
 
 Full-stack developer in Provo, UT. I ship TypeScript web apps end to end — React/Next.js on the client, Node and Postgres on the server — including payments, auth, and the awkward production details that tutorials skip.
 
-Currently building at [Spot Parking](https://github.com/spotparking).
-
 ## Shipped 📦
 
 - **[ClackForge](https://github.com/nickgriff99/clackforge)** — Full-stack keyboard store with a 3D configurator, server-verified pricing, and concurrency-safe Stripe checkout. [Live demo](https://clackforge-client.onrender.com)
